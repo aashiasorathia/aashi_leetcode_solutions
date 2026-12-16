@@ -19,7 +19,7 @@ class Solution:
         n = len(nums)
         res = []
         for c in (cand1, cand2):
-            if c is not None and nums.count(c) > n // 3:
+            if c is not None and nums.count(c) > n / 3:
                 res.append(c)
         return res
             
