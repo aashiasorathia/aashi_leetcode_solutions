@@ -21,7 +21,7 @@ class Solution:
                 window_sum -= nums[left]
                 left += 1
 
-            # window is exactly k and all distinct
+            # window is exactly k and all are distinct 
             if right - left + 1 == k:
                 best = max(best, window_sum)
 
